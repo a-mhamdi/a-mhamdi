@@ -6,13 +6,13 @@ Julia, Python, C++, and bash are my daily tools, with MATLAB, LabVIEW, and JavaS
 <!--START_SECTION:waka-->
 
 ```txt
-From: 08 December 2026 - To: 15 December 2026
+From: 09 December 2026 - To: 16 December 2026
 
-Vue          6 hrs 41 mins         >>>>>>>>>----------------   34.26 %
-sh           3 hrs 17 mins         >>>>---------------------   16.83 %
-Other        3 hrs 11 mins         >>>>---------------------   16.31 %
-TeX          3 hrs 7 mins          >>>>---------------------   16.05 %
-YAML         1 hr 56 mins          >>-----------------------   09.98 %
+Vue          6 hrs 42 mins         >>>>>>>------------------   28.94 %
+sh           4 hrs 46 mins         >>>>>--------------------   20.62 %
+Other        4 hrs 22 mins         >>>>>--------------------   18.88 %
+TeX          4 hrs 20 mins         >>>>>--------------------   18.73 %
+YAML         1 hr 57 mins          >>-----------------------   08.45 %
 ```
 
 <!--END_SECTION:waka-->
